@@ -88,6 +88,11 @@
     <div class="menu-subpanel" id="ingredientsContent" hidden>
       <p class="hint">Hake ab, was du zu Hause hast. Passende Cocktails werden hervorgehoben. Das Glas-Symbol legt fest, ob eine Zutat alkoholisch ist.</p>
       <input class="search" id="ingredientSearch" placeholder="Zutat suchen …" aria-label="Zutat suchen">
+      <label class="hint" for="ingredientViewFilter">Anzeige der Zutaten</label>
+      <select class="search" id="ingredientViewFilter" aria-label="Zutatenanzeige">
+        <option value="all">Alle Zutaten</option>
+        <option value="available">Nur vorhandene Zutaten</option>
+      </select>
       <p class="owned-summary">Vorhanden: <strong id="ownedCount">0 / 0</strong></p>
       <div class="ingredient-list" id="ingredientList"></div>
       <form class="add-ing" id="addIngredientForm"><div class="add-ing-row"><input id="newIngredient" placeholder="Neue Zutat …" aria-label="Name der neuen Zutat" required maxlength="80"><button class="btn primary" type="submit" aria-label="Zutat hinzufügen">+</button></div></form>
