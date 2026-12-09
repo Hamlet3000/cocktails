@@ -178,1527 +178,1527 @@
     {
       "_id": "2",
       "title": "Absinth",
-      "alcoholic": "1",
-      "available": "0",
+      "alcoholic": true,
+      "available": false,
       "color": "#8FCE86"
     },
     {
       "_id": "3",
       "title": "Acerolasaft",
-      "alcoholic": "0",
-      "available": "0",
+      "alcoholic": false,
+      "available": false,
       "color": "#E3FFFC"
     },
     {
       "_id": "4",
       "title": "Ahornsirup",
-      "alcoholic": "0",
-      "available": "0",
+      "alcoholic": false,
+      "available": false,
       "color": "#E3BC71"
     },
     {
       "_id": "5",
       "title": "Amarena Kirsch Sirup",
-      "alcoholic": "0",
-      "available": "0",
+      "alcoholic": false,
+      "available": false,
       "color": "#FF0015"
     },
     {
       "_id": "6",
       "title": "Amaretto",
-      "alcoholic": "1",
-      "available": "0",
+      "alcoholic": true,
+      "available": false,
       "color": "#D4A0B8"
     },
     {
       "_id": "7",
       "title": "Amarula",
-      "alcoholic": "1",
-      "available": "0",
+      "alcoholic": true,
+      "available": false,
       "color": "#E3FFFC"
     },
     {
       "_id": "8",
       "title": "Ananassaft",
-      "alcoholic": "0",
-      "available": "0",
+      "alcoholic": false,
+      "available": false,
       "color": "#FBFF00"
     },
     {
       "_id": "9",
       "title": "Ananassirup",
-      "alcoholic": "0",
-      "available": "0",
+      "alcoholic": false,
+      "available": false,
       "color": "#FBFF00"
     },
     {
       "_id": "10",
       "title": "Angostura Bitter",
-      "alcoholic": "1",
-      "available": "0",
+      "alcoholic": true,
+      "available": false,
       "color": "#F08070"
     },
     {
       "_id": "11",
       "title": "Aperol",
-      "alcoholic": "1",
-      "available": "0",
+      "alcoholic": true,
+      "available": false,
       "color": "#FEB867"
     },
     {
       "_id": "12",
       "title": "Apfellikör (Saurer Apfel)",
-      "alcoholic": "1",
-      "available": "0",
+      "alcoholic": true,
+      "available": false,
       "color": "#B6D28A"
     },
     {
       "_id": "13",
       "title": "Apfelsaft",
-      "alcoholic": "0",
-      "available": "0",
+      "alcoholic": false,
+      "available": false,
       "color": "#B6D28A"
     },
     {
       "_id": "14",
       "title": "Apfelsaft (naturtrüb)",
-      "alcoholic": "0",
-      "available": "0",
+      "alcoholic": false,
+      "available": false,
       "color": "#B6D28A"
     },
     {
       "_id": "15",
       "title": "Apricot Brandy",
-      "alcoholic": "1",
-      "available": "0",
+      "alcoholic": true,
+      "available": false,
       "color": "#F2A17F"
     },
     {
       "_id": "16",
       "title": "Aprikosensaft",
-      "alcoholic": "0",
-      "available": "0",
+      "alcoholic": false,
+      "available": false,
       "color": "#F2A17F"
     },
     {
       "_id": "17",
       "title": "Aquavit",
-      "alcoholic": "1",
-      "available": "0",
+      "alcoholic": true,
+      "available": false,
       "color": "#C99566"
     },
     {
       "_id": "18",
       "title": "Bénédictine D.O.M.",
-      "alcoholic": "1",
-      "available": "0",
+      "alcoholic": true,
+      "available": false,
       "color": "#E3FFFC"
     },
     {
       "_id": "19",
       "title": "Banane(n)",
-      "alcoholic": "0",
-      "available": "0",
+      "alcoholic": false,
+      "available": false,
       "color": "#F2DC79"
     },
     {
       "_id": "20",
       "title": "Bananensaft",
-      "alcoholic": "0",
-      "available": "0",
+      "alcoholic": false,
+      "available": false,
       "color": "#F2DC79"
     },
     {
       "_id": "21",
       "title": "Bananensirup (gelb)",
-      "alcoholic": "0",
-      "available": "0",
+      "alcoholic": false,
+      "available": false,
       "color": "#F2DC79"
     },
     {
       "_id": "22",
       "title": "Basilikumblätter",
-      "alcoholic": "0",
-      "available": "0",
+      "alcoholic": false,
+      "available": false,
       "color": "#80B78A"
     },
     {
       "_id": "23",
       "title": "Bier (Weizen)",
-      "alcoholic": "1",
-      "available": "0",
+      "alcoholic": true,
+      "available": false,
       "color": "#D7B66D"
     },
     {
       "_id": "24",
       "title": "Birne(n)",
-      "alcoholic": "0",
-      "available": "0",
+      "alcoholic": false,
+      "available": false,
       "color": "#BFD68C"
     },
     {
       "_id": "25",
       "title": "Birnensaft",
-      "alcoholic": "0",
-      "available": "0",
+      "alcoholic": false,
+      "available": false,
       "color": "#BFD68C"
     },
     {
       "_id": "26",
       "title": "Bitter Lemon",
-      "alcoholic": "0",
-      "available": "0",
+      "alcoholic": false,
+      "available": false,
       "color": "#F08070"
     },
     {
       "_id": "27",
       "title": "Blue Curacao",
-      "alcoholic": "1",
-      "available": "0",
+      "alcoholic": true,
+      "available": false,
       "color": "#069FFE"
     },
     {
       "_id": "28",
       "title": "Blue Curacao Sirup",
-      "alcoholic": "0",
-      "available": "0",
+      "alcoholic": false,
+      "available": false,
       "color": "#2F7EFE"
     },
     {
       "_id": "29",
       "title": "Blutorangenlikör",
-      "alcoholic": "1",
-      "available": "0",
+      "alcoholic": true,
+      "available": false,
       "color": "#F08070"
     },
     {
       "_id": "30",
       "title": "Blutorangensaft",
-      "alcoholic": "0",
-      "available": "0",
+      "alcoholic": false,
+      "available": false,
       "color": "#F08070"
     },
     {
       "_id": "31",
       "title": "Blutorangensirup",
-      "alcoholic": "0",
-      "available": "0",
+      "alcoholic": false,
+      "available": false,
       "color": "#F08070"
     },
     {
       "_id": "32",
       "title": "Bols Red Orange",
-      "alcoholic": "1",
-      "available": "0",
+      "alcoholic": true,
+      "available": false,
       "color": "#F5AE69"
     },
     {
       "_id": "33",
       "title": "Brandy",
-      "alcoholic": "1",
-      "available": "0",
+      "alcoholic": true,
+      "available": false,
       "color": "#FF9D47"
     },
     {
       "_id": "34",
       "title": "Brombeere(n)",
-      "alcoholic": "0",
-      "available": "0",
+      "alcoholic": false,
+      "available": false,
       "color": "#A17BC1"
     },
     {
       "_id": "35",
       "title": "Brombeerlikör",
-      "alcoholic": "1",
-      "available": "0",
+      "alcoholic": true,
+      "available": false,
       "color": "#A17BC1"
     },
     {
       "_id": "36",
       "title": "Brombeersirup",
-      "alcoholic": "0",
-      "available": "0",
+      "alcoholic": false,
+      "available": false,
       "color": "#A17BC1"
     },
     {
       "_id": "37",
       "title": "Cachaca",
-      "alcoholic": "1",
-      "available": "0",
+      "alcoholic": true,
+      "available": false,
       "color": "#C99566"
     },
     {
       "_id": "38",
       "title": "Calvados",
-      "alcoholic": "1",
-      "available": "0",
+      "alcoholic": true,
+      "available": false,
       "color": "#E3FFFC"
     },
     {
       "_id": "39",
       "title": "Campari",
-      "alcoholic": "1",
-      "available": "0",
+      "alcoholic": true,
+      "available": false,
       "color": "#F08070"
     },
     {
       "_id": "40",
       "title": "Cassissirup",
-      "alcoholic": "0",
-      "available": "0",
+      "alcoholic": false,
+      "available": false,
       "color": "#A55E8C"
     },
     {
       "_id": "41",
       "title": "Charleston Follies",
-      "alcoholic": "1",
-      "available": "0",
+      "alcoholic": true,
+      "available": false,
       "color": "#E3FFFC"
     },
     {
       "_id": "42",
       "title": "Cherry Brandy",
-      "alcoholic": "1",
-      "available": "0",
+      "alcoholic": true,
+      "available": false,
       "color": "#D96B75"
     },
     {
       "_id": "43",
       "title": "Cognac",
-      "alcoholic": "1",
-      "available": "0",
+      "alcoholic": true,
+      "available": false,
       "color": "#C99566"
     },
     {
       "_id": "46",
       "title": "Cola",
-      "alcoholic": "0",
-      "available": "0",
+      "alcoholic": false,
+      "available": false,
       "color": "#0D0D0D"
     },
     {
       "_id": "47",
       "title": "Cranberry Mixer (Rose's)",
-      "alcoholic": "0",
-      "available": "0",
+      "alcoholic": false,
+      "available": false,
       "color": "#BA647E"
     },
     {
       "_id": "48",
       "title": "Cranberrylikör",
-      "alcoholic": "1",
-      "available": "0",
+      "alcoholic": true,
+      "available": false,
       "color": "#BA647E"
     },
     {
       "_id": "49",
       "title": "Cranberrysaft",
-      "alcoholic": "0",
-      "available": "0",
+      "alcoholic": false,
+      "available": false,
       "color": "#BA647E"
     },
     {
       "_id": "50",
       "title": "Cranberrysirup",
-      "alcoholic": "0",
-      "available": "0",
+      "alcoholic": false,
+      "available": false,
       "color": "#BA647E"
     },
     {
       "_id": "51",
       "title": "Cream of Coconut",
-      "alcoholic": "0",
-      "available": "0",
+      "alcoholic": false,
+      "available": false,
       "color": "#E9E1C9"
     },
     {
       "_id": "53",
       "title": "Cream of Coconut deluxe",
-      "alcoholic": "0",
-      "available": "0",
+      "alcoholic": false,
+      "available": false,
       "color": "#E9E1C9"
     },
     {
       "_id": "54",
       "title": "Creme de Banana",
-      "alcoholic": "1",
-      "available": "0",
+      "alcoholic": true,
+      "available": false,
       "color": "#F2DC79"
     },
     {
       "_id": "55",
       "title": "Creme de Cacao (braun)",
-      "alcoholic": "1",
-      "available": "0",
+      "alcoholic": true,
+      "available": false,
       "color": "#9B786F"
     },
     {
       "_id": "56",
       "title": "Creme de Cacao (weiß)",
-      "alcoholic": "1",
-      "available": "0",
+      "alcoholic": true,
+      "available": false,
       "color": "#FCFCFC"
     },
     {
       "_id": "57",
       "title": "Creme de Cassis",
-      "alcoholic": "1",
-      "available": "0",
+      "alcoholic": true,
+      "available": false,
       "color": "#A55E8C"
     },
     {
       "_id": "58",
       "title": "Creme de Menthe (grün)",
-      "alcoholic": "1",
-      "available": "0",
+      "alcoholic": true,
+      "available": false,
       "color": "#18CC00"
     },
     {
       "_id": "59",
       "title": "Curacao Orange",
-      "alcoholic": "1",
-      "available": "0",
+      "alcoholic": true,
+      "available": false,
       "color": "#F5AE69"
     },
     {
       "_id": "60",
       "title": "Drambuie",
-      "alcoholic": "1",
-      "available": "0",
+      "alcoholic": true,
+      "available": false,
       "color": "#E3FFFC"
     },
     {
       "_id": "61",
       "title": "Eierlikör",
-      "alcoholic": "1",
-      "available": "0",
+      "alcoholic": true,
+      "available": false,
       "color": "#D4A0B8"
     },
     {
       "_id": "62",
       "title": "Eiweiß",
-      "alcoholic": "0",
-      "available": "0",
+      "alcoholic": false,
+      "available": false,
       "color": "#FFFFFF"
     },
     {
       "_id": "63",
       "title": "Erdbeere(n)",
-      "alcoholic": "0",
-      "available": "0",
+      "alcoholic": false,
+      "available": false,
       "color": "#FF0011"
     },
     {
       "_id": "64",
       "title": "Erdbeerlikör",
-      "alcoholic": "1",
-      "available": "0",
+      "alcoholic": true,
+      "available": false,
       "color": "#FF0011"
     },
     {
       "_id": "65",
       "title": "Erdbeerlimes",
-      "alcoholic": "1",
-      "available": "0",
+      "alcoholic": true,
+      "available": false,
       "color": "#FF1424"
     },
     {
       "_id": "66",
       "title": "Erdbeersaft",
-      "alcoholic": "0",
-      "available": "0",
+      "alcoholic": false,
+      "available": false,
       "color": "#FF0011"
     },
     {
       "_id": "67",
       "title": "Erdbeersirup",
-      "alcoholic": "0",
-      "available": "0",
+      "alcoholic": false,
+      "available": false,
       "color": "#FF0011"
     },
     {
       "_id": "68",
       "title": "Galliano",
-      "alcoholic": "1",
-      "available": "0",
+      "alcoholic": true,
+      "available": false,
       "color": "#E3FFFC"
     },
     {
       "_id": "69",
       "title": "Gin",
-      "alcoholic": "1",
-      "available": "0",
+      "alcoholic": true,
+      "available": false,
       "color": "#B5D7C0"
     },
     {
       "_id": "71",
       "title": "Ginger Ale",
-      "alcoholic": "0",
-      "available": "0",
+      "alcoholic": false,
+      "available": false,
       "color": "#A6D5D2"
     },
     {
       "_id": "72",
       "title": "Granatapfelsaft",
-      "alcoholic": "0",
-      "available": "0",
+      "alcoholic": false,
+      "available": false,
       "color": "#D11C00"
     },
     {
       "_id": "73",
       "title": "Grand Marnier (Cordon Rouge)",
-      "alcoholic": "1",
-      "available": "0",
+      "alcoholic": true,
+      "available": false,
       "color": "#E3FFFC"
     },
     {
       "_id": "74",
       "title": "Grapefruitsaft",
-      "alcoholic": "0",
-      "available": "0",
+      "alcoholic": false,
+      "available": false,
       "color": "#E99A9B"
     },
     {
       "_id": "75",
       "title": "Grappa Aprikose",
-      "alcoholic": "1",
-      "available": "0",
+      "alcoholic": true,
+      "available": false,
       "color": "#F2A17F"
     },
     {
       "_id": "76",
       "title": "Grenadinesirup",
-      "alcoholic": "0",
-      "available": "0",
+      "alcoholic": false,
+      "available": false,
       "color": "#F08070"
     },
     {
       "_id": "77",
       "title": "Guavensaft",
-      "alcoholic": "0",
-      "available": "0",
+      "alcoholic": false,
+      "available": false,
       "color": "#E99AA5"
     },
     {
       "_id": "78",
       "title": "Haselnusslikör (Frangelico)",
-      "alcoholic": "1",
-      "available": "0",
+      "alcoholic": true,
+      "available": false,
       "color": "#AD3D00"
     },
     {
       "_id": "79",
       "title": "Heidelbeeren",
-      "alcoholic": "0",
-      "available": "0",
+      "alcoholic": false,
+      "available": false,
       "color": "#783C9F"
     },
     {
       "_id": "80",
       "title": "Himbeeren",
-      "alcoholic": "0",
-      "available": "0",
+      "alcoholic": false,
+      "available": false,
       "color": "#E987A6"
     },
     {
       "_id": "81",
       "title": "Himbeerlikör",
-      "alcoholic": "1",
-      "available": "0",
+      "alcoholic": true,
+      "available": false,
       "color": "#E987A6"
     },
     {
       "_id": "82",
       "title": "Himbeersaft",
-      "alcoholic": "0",
-      "available": "0",
+      "alcoholic": false,
+      "available": false,
       "color": "#E987A6"
     },
     {
       "_id": "83",
       "title": "Himbeersirup",
-      "alcoholic": "0",
-      "available": "0",
+      "alcoholic": false,
+      "available": false,
       "color": "#E987A6"
     },
     {
       "_id": "84",
       "title": "Honig",
-      "alcoholic": "0",
-      "available": "0",
+      "alcoholic": false,
+      "available": false,
       "color": "#FFC252"
     },
     {
       "_id": "85",
       "title": "Irish Cream (Bailey's)",
-      "alcoholic": "1",
-      "available": "0",
+      "alcoholic": true,
+      "available": false,
       "color": "#F1E8D5"
     },
     {
       "_id": "86",
       "title": "Johannisbeersaft (schwarz)",
-      "alcoholic": "0",
-      "available": "0",
+      "alcoholic": false,
+      "available": false,
       "color": "#610000"
     },
     {
       "_id": "88",
       "title": "Kaffeelikör (Kahlua)",
-      "alcoholic": "1",
-      "available": "0",
+      "alcoholic": true,
+      "available": false,
       "color": "#3A3431"
     },
     {
       "_id": "90",
       "title": "Kaffeesahne",
-      "alcoholic": "0",
-      "available": "0",
+      "alcoholic": false,
+      "available": false,
       "color": "#EDEDED"
     },
     {
       "_id": "91",
       "title": "Karamellsirup",
-      "alcoholic": "0",
-      "available": "0",
+      "alcoholic": false,
+      "available": false,
       "color": "#E3BC71"
     },
     {
       "_id": "92",
       "title": "Kardamom",
-      "alcoholic": "0",
-      "available": "0",
+      "alcoholic": false,
+      "available": false,
       "color": "#C58B63"
     },
     {
       "_id": "93",
       "title": "Kirschlikör",
-      "alcoholic": "1",
-      "available": "0",
+      "alcoholic": true,
+      "available": false,
       "color": "#FF2436"
     },
     {
       "_id": "94",
       "title": "Kirschsaft",
-      "alcoholic": "0",
-      "available": "0",
+      "alcoholic": false,
+      "available": false,
       "color": "#FE394A"
     },
     {
       "_id": "95",
       "title": "Kirschsirup",
-      "alcoholic": "0",
-      "available": "0",
+      "alcoholic": false,
+      "available": false,
       "color": "#FF1A2D"
     },
     {
       "_id": "96",
       "title": "Kiwilikör",
-      "alcoholic": "1",
-      "available": "0",
+      "alcoholic": true,
+      "available": false,
       "color": "#B9FEB4"
     },
     {
       "_id": "97",
       "title": "Kiwisirup",
-      "alcoholic": "0",
-      "available": "0",
+      "alcoholic": false,
+      "available": false,
       "color": "#C2FFCE"
     },
     {
       "_id": "98",
       "title": "Kokoslikör (Batida de Coco)",
-      "alcoholic": "1",
-      "available": "0",
+      "alcoholic": true,
+      "available": false,
       "color": "#FFFFFF"
     },
     {
       "_id": "99",
       "title": "Kokoslikör (Malibu)",
-      "alcoholic": "1",
-      "available": "0",
+      "alcoholic": true,
+      "available": false,
       "color": "#E9E1C9"
     },
     {
       "_id": "100",
       "title": "Kokossirup",
-      "alcoholic": "0",
-      "available": "0",
+      "alcoholic": false,
+      "available": false,
       "color": "#E9E1C9"
     },
     {
       "_id": "101",
       "title": "Kräuterlimonade (Almdudler)",
-      "alcoholic": "0",
-      "available": "0",
+      "alcoholic": false,
+      "available": false,
       "color": "#A6D5D2"
     },
     {
       "_id": "102",
       "title": "Kreuzkümmel",
-      "alcoholic": "0",
-      "available": "0",
+      "alcoholic": false,
+      "available": false,
       "color": "#C58B63"
     },
     {
       "_id": "104",
       "title": "Kumquat(s)",
-      "alcoholic": "0",
-      "available": "0",
+      "alcoholic": false,
+      "available": false,
       "color": "#E3FFFC"
     },
     {
       "_id": "105",
       "title": "Lebkuchensirup",
-      "alcoholic": "0",
-      "available": "0",
+      "alcoholic": false,
+      "available": false,
       "color": "#E3BC71"
     },
     {
       "_id": "106",
       "title": "Lemon Squash (Rose's)",
-      "alcoholic": "0",
-      "available": "0",
+      "alcoholic": false,
+      "available": false,
       "color": "#F0DF7A"
     },
     {
       "_id": "107",
       "title": "Licor 43",
-      "alcoholic": "1",
-      "available": "0",
+      "alcoholic": true,
+      "available": false,
       "color": "#E3FFFC"
     },
     {
       "_id": "108",
       "title": "Lime Juice Cordial",
-      "alcoholic": "0",
-      "available": "0",
+      "alcoholic": false,
+      "available": false,
       "color": "#C4DE83"
     },
     {
       "_id": "109",
       "title": "Limette(n)",
-      "alcoholic": "0",
-      "available": "0",
+      "alcoholic": false,
+      "available": false,
       "color": "#C4DE83"
     },
     {
       "_id": "110",
       "title": "Limettenlikör",
-      "alcoholic": "1",
-      "available": "0",
+      "alcoholic": true,
+      "available": false,
       "color": "#C4DE83"
     },
     {
       "_id": "111",
       "title": "Limettensaft",
-      "alcoholic": "0",
-      "available": "0",
+      "alcoholic": false,
+      "available": false,
       "color": "#C4DE83"
     },
     {
       "_id": "112",
       "title": "Limettensirup",
-      "alcoholic": "0",
-      "available": "0",
+      "alcoholic": false,
+      "available": false,
       "color": "#C4DE83"
     },
     {
       "_id": "113",
       "title": "Macadamiasirup",
-      "alcoholic": "0",
-      "available": "0",
+      "alcoholic": false,
+      "available": false,
       "color": "#E3BC71"
     },
     {
       "_id": "115",
       "title": "Mandarine Napoleon",
-      "alcoholic": "1",
-      "available": "0",
+      "alcoholic": true,
+      "available": false,
       "color": "#F5AE69"
     },
     {
       "_id": "116",
       "title": "Mandarinensaft",
-      "alcoholic": "0",
-      "available": "0",
+      "alcoholic": false,
+      "available": false,
       "color": "#F5AE69"
     },
     {
       "_id": "117",
       "title": "Mandelsirup",
-      "alcoholic": "0",
-      "available": "0",
+      "alcoholic": false,
+      "available": false,
       "color": "#E3BC71"
     },
     {
       "_id": "118",
       "title": "Mangolikör",
-      "alcoholic": "1",
-      "available": "0",
+      "alcoholic": true,
+      "available": false,
       "color": "#F3AC65"
     },
     {
       "_id": "119",
       "title": "Mangosaft",
-      "alcoholic": "0",
-      "available": "0",
+      "alcoholic": false,
+      "available": false,
       "color": "#F3AC65"
     },
     {
       "_id": "120",
       "title": "Mangosirup",
-      "alcoholic": "0",
-      "available": "0",
+      "alcoholic": false,
+      "available": false,
       "color": "#F3AC65"
     },
     {
       "_id": "121",
       "title": "Mangoviertel",
-      "alcoholic": "0",
-      "available": "0",
+      "alcoholic": false,
+      "available": false,
       "color": "#F3AC65"
     },
     {
       "_id": "122",
       "title": "Maracujalikör (Passoa)",
-      "alcoholic": "1",
-      "available": "0",
+      "alcoholic": true,
+      "available": false,
       "color": "#F4C36A"
     },
     {
       "_id": "123",
       "title": "Maracujasaft",
-      "alcoholic": "0",
-      "available": "0",
+      "alcoholic": false,
+      "available": false,
       "color": "#F4C36A"
     },
     {
       "_id": "124",
       "title": "Maracujasirup",
-      "alcoholic": "0",
-      "available": "0",
+      "alcoholic": false,
+      "available": false,
       "color": "#F4C36A"
     },
     {
       "_id": "125",
       "title": "Maraschinolikör",
-      "alcoholic": "1",
-      "available": "0",
+      "alcoholic": true,
+      "available": false,
       "color": "#D4A0B8"
     },
     {
       "_id": "126",
       "title": "Mekhong",
-      "alcoholic": "1",
-      "available": "0",
+      "alcoholic": true,
+      "available": false,
       "color": "#E3FFFC"
     },
     {
       "_id": "127",
       "title": "Melonenlikör",
-      "alcoholic": "1",
-      "available": "0",
+      "alcoholic": true,
+      "available": false,
       "color": "#B9D88A"
     },
     {
       "_id": "129",
       "title": "Metaxa",
-      "alcoholic": "1",
-      "available": "0",
+      "alcoholic": true,
+      "available": false,
       "color": "#C99566"
     },
     {
       "_id": "130",
       "title": "Milch",
-      "alcoholic": "0",
-      "available": "0",
+      "alcoholic": false,
+      "available": false,
       "color": "#F1E8D5"
     },
     {
       "_id": "131",
       "title": "Minzeblätter (Krauseminze)",
-      "alcoholic": "0",
-      "available": "0",
+      "alcoholic": false,
+      "available": false,
       "color": "#80B78A"
     },
     {
       "_id": "132",
       "title": "Minzezweig",
-      "alcoholic": "0",
-      "available": "0",
+      "alcoholic": false,
+      "available": false,
       "color": "#80B78A"
     },
     {
       "_id": "133",
       "title": "Mozartlikör (weiß)",
-      "alcoholic": "1",
-      "available": "0",
+      "alcoholic": true,
+      "available": false,
       "color": "#D4A0B8"
     },
     {
       "_id": "134",
       "title": "Nektarine(n)",
-      "alcoholic": "0",
-      "available": "0",
+      "alcoholic": false,
+      "available": false,
       "color": "#E3FFFC"
     },
     {
       "_id": "135",
       "title": "Olive(n)",
-      "alcoholic": "0",
-      "available": "0",
+      "alcoholic": false,
+      "available": false,
       "color": "#9EB7A0"
     },
     {
       "_id": "136",
       "title": "Orangensaft",
-      "alcoholic": "0",
-      "available": "0",
+      "alcoholic": false,
+      "available": false,
       "color": "#F5AE69"
     },
     {
       "_id": "138",
       "title": "Parfait Amour",
-      "alcoholic": "1",
-      "available": "0",
+      "alcoholic": true,
+      "available": false,
       "color": "#E3FFFC"
     },
     {
       "_id": "139",
       "title": "Peach Brandy",
-      "alcoholic": "1",
-      "available": "0",
+      "alcoholic": true,
+      "available": false,
       "color": "#F2A17F"
     },
     {
       "_id": "140",
       "title": "Pernod",
-      "alcoholic": "1",
-      "available": "0",
+      "alcoholic": true,
+      "available": false,
       "color": "#E3FFFC"
     },
     {
       "_id": "141",
       "title": "Pfefferminzsirup",
-      "alcoholic": "0",
-      "available": "0",
+      "alcoholic": false,
+      "available": false,
       "color": "#C58B63"
     },
     {
       "_id": "142",
       "title": "Pfirsichlikör",
-      "alcoholic": "1",
-      "available": "0",
+      "alcoholic": true,
+      "available": false,
       "color": "#F2A17F"
     },
     {
       "_id": "143",
       "title": "Pfirsichsaft",
-      "alcoholic": "0",
-      "available": "0",
+      "alcoholic": false,
+      "available": false,
       "color": "#F2A17F"
     },
     {
       "_id": "144",
       "title": "Pfirsichsirup",
-      "alcoholic": "0",
-      "available": "0",
+      "alcoholic": false,
+      "available": false,
       "color": "#F2A17F"
     },
     {
       "_id": "145",
       "title": "Pflaumenlikör",
-      "alcoholic": "1",
-      "available": "0",
+      "alcoholic": true,
+      "available": false,
       "color": "#D4A0B8"
     },
     {
       "_id": "146",
       "title": "Pisang Ambon",
-      "alcoholic": "1",
-      "available": "0",
+      "alcoholic": true,
+      "available": false,
       "color": "#E3FFFC"
     },
     {
       "_id": "147",
       "title": "Pisco",
-      "alcoholic": "1",
-      "available": "0",
+      "alcoholic": true,
+      "available": false,
       "color": "#C8E2E6"
     },
     {
       "_id": "148",
       "title": "Pistaziensirup",
-      "alcoholic": "0",
-      "available": "0",
+      "alcoholic": false,
+      "available": false,
       "color": "#E3BC71"
     },
     {
       "_id": "149",
       "title": "Pfeffer",
-      "alcoholic": "0",
-      "available": "0",
+      "alcoholic": false,
+      "available": false,
       "color": "#534E4B"
     },
     {
       "_id": "150",
       "title": "Zimt",
-      "alcoholic": "0",
-      "available": "0",
+      "alcoholic": false,
+      "available": false,
       "color": "#C58B63"
     },
     {
       "_id": "151",
       "title": "Puderzucker",
-      "alcoholic": "0",
-      "available": "0",
+      "alcoholic": false,
+      "available": false,
       "color": "#FFFFFF"
     },
     {
       "_id": "152",
       "title": "Rohrzucker (braun)",
-      "alcoholic": "0",
-      "available": "0",
+      "alcoholic": false,
+      "available": false,
       "color": "#E3BC71"
     },
     {
       "_id": "153",
       "title": "Rohrzucker (weiß)",
-      "alcoholic": "0",
-      "available": "0",
+      "alcoholic": false,
+      "available": false,
       "color": "#FFFFFF"
     },
     {
       "_id": "155",
       "title": "Rum (braun)",
-      "alcoholic": "1",
-      "available": "0",
+      "alcoholic": true,
+      "available": false,
       "color": "#C99566"
     },
     {
       "_id": "160",
       "title": "Rum Overproof",
-      "alcoholic": "1",
-      "available": "0",
+      "alcoholic": true,
+      "available": false,
       "color": "#C99566"
     },
     {
       "_id": "165",
       "title": "Rum (weiß)",
-      "alcoholic": "1",
-      "available": "0",
+      "alcoholic": true,
+      "available": false,
       "color": "#FFECDB"
     },
     {
       "_id": "168",
       "title": "Sahne",
-      "alcoholic": "0",
-      "available": "0",
+      "alcoholic": false,
+      "available": false,
       "color": "#F1E8D5"
     },
     {
       "_id": "170",
       "title": "Schokoladensirup (braun)",
-      "alcoholic": "0",
-      "available": "0",
+      "alcoholic": false,
+      "available": false,
       "color": "#9B786F"
     },
     {
       "_id": "171",
       "title": "Schokoladensirup (weiß)",
-      "alcoholic": "0",
-      "available": "0",
+      "alcoholic": false,
+      "available": false,
       "color": "#FFEBE5"
     },
     {
       "_id": "172",
       "title": "Sekt",
-      "alcoholic": "1",
-      "available": "0",
+      "alcoholic": true,
+      "available": false,
       "color": "#F1E3A3"
     },
     {
       "_id": "173",
       "title": "Sherry Medium Dry",
-      "alcoholic": "1",
-      "available": "0",
+      "alcoholic": true,
+      "available": false,
       "color": "#C18DA8"
     },
     {
       "_id": "174",
       "title": "Soda",
-      "alcoholic": "0",
-      "available": "0",
+      "alcoholic": false,
+      "available": false,
       "color": "#A6D5D2"
     },
     {
       "_id": "175",
       "title": "Southern Comfort",
-      "alcoholic": "1",
-      "available": "0",
+      "alcoholic": true,
+      "available": false,
       "color": "#E3FFFC"
     },
     {
       "_id": "176",
       "title": "Spicy Sirup (Monin)",
-      "alcoholic": "0",
-      "available": "0",
+      "alcoholic": false,
+      "available": false,
       "color": "#E3BC71"
     },
     {
       "_id": "177",
       "title": "Stück Zitronenschale",
-      "alcoholic": "0",
-      "available": "0",
+      "alcoholic": false,
+      "available": false,
       "color": "#F0DF7A"
     },
     {
       "_id": "178",
       "title": "Sweet & Sour Mix",
-      "alcoholic": "0",
-      "available": "0",
+      "alcoholic": false,
+      "available": false,
       "color": "#E3FFFC"
     },
     {
       "_id": "179",
       "title": "Tabasco (rot)",
-      "alcoholic": "0",
-      "available": "0",
+      "alcoholic": false,
+      "available": false,
       "color": "#E04242"
     },
     {
       "_id": "180",
       "title": "Tequila (braun)",
-      "alcoholic": "1",
-      "available": "0",
+      "alcoholic": true,
+      "available": false,
       "color": "#FFA947"
     },
     {
       "_id": "181",
       "title": "Tequila (weiß)",
-      "alcoholic": "1",
-      "available": "0",
+      "alcoholic": true,
+      "available": false,
       "color": "#C8E2E6"
     },
     {
       "_id": "182",
       "title": "Tonic Water",
-      "alcoholic": "0",
-      "available": "0",
+      "alcoholic": false,
+      "available": false,
       "color": "#A6D5D2"
     },
     {
       "_id": "183",
       "title": "Traubensaft (rot)",
-      "alcoholic": "0",
-      "available": "0",
+      "alcoholic": false,
+      "available": false,
       "color": "#AC6C8D"
     },
     {
       "_id": "184",
       "title": "Triple Sec (Cointreau)",
-      "alcoholic": "1",
-      "available": "0",
+      "alcoholic": true,
+      "available": false,
       "color": "#F5AE69"
     },
     {
       "_id": "185",
       "title": "Vanillelikör",
-      "alcoholic": "1",
-      "available": "0",
+      "alcoholic": true,
+      "available": false,
       "color": "#D4A0B8"
     },
     {
       "_id": "186",
       "title": "Vanillesirup",
-      "alcoholic": "0",
-      "available": "0",
+      "alcoholic": false,
+      "available": false,
       "color": "#E3BC71"
     },
     {
       "_id": "187",
       "title": "Wassermelonensirup",
-      "alcoholic": "0",
-      "available": "0",
+      "alcoholic": false,
+      "available": false,
       "color": "#B9D88A"
     },
     {
       "_id": "189",
       "title": "Wermut Bianco",
-      "alcoholic": "1",
-      "available": "0",
+      "alcoholic": true,
+      "available": false,
       "color": "#C18DA8"
     },
     {
       "_id": "190",
       "title": "Wermut Extra Dry",
-      "alcoholic": "1",
-      "available": "0",
+      "alcoholic": true,
+      "available": false,
       "color": "#C18DA8"
     },
     {
       "_id": "191",
       "title": "Wermut Rosso",
-      "alcoholic": "1",
-      "available": "0",
+      "alcoholic": true,
+      "available": false,
       "color": "#C18DA8"
     },
     {
       "_id": "194",
       "title": "Whisky",
-      "alcoholic": "1",
-      "available": "0",
+      "alcoholic": true,
+      "available": false,
       "color": "#C99566"
     },
     {
       "_id": "195",
       "title": "Wildkirschlikör",
-      "alcoholic": "1",
-      "available": "0",
+      "alcoholic": true,
+      "available": false,
       "color": "#D96B75"
     },
     {
       "_id": "196",
       "title": "Williams Christbirne",
-      "alcoholic": "1",
-      "available": "0",
+      "alcoholic": true,
+      "available": false,
       "color": "#BFD68C"
     },
     {
       "_id": "197",
       "title": "Wodka",
-      "alcoholic": "1",
-      "available": "0",
+      "alcoholic": true,
+      "available": false,
       "color": "#C8E2E6"
     },
     {
       "_id": "198",
       "title": "Wodka (50%)",
-      "alcoholic": "1",
-      "available": "0",
+      "alcoholic": true,
+      "available": false,
       "color": "#C8E2E6"
     },
     {
       "_id": "199",
       "title": "Wodka Cassis",
-      "alcoholic": "1",
-      "available": "0",
+      "alcoholic": true,
+      "available": false,
       "color": "#A55E8C"
     },
     {
       "_id": "200",
       "title": "Wodka Cranberry",
-      "alcoholic": "1",
-      "available": "0",
+      "alcoholic": true,
+      "available": false,
       "color": "#BA647E"
     },
     {
       "_id": "201",
       "title": "Wodka Himbeere",
-      "alcoholic": "1",
-      "available": "0",
+      "alcoholic": true,
+      "available": false,
       "color": "#E987A6"
     },
     {
       "_id": "202",
       "title": "Wodka Mandarine",
-      "alcoholic": "1",
-      "available": "0",
+      "alcoholic": true,
+      "available": false,
       "color": "#F5AE69"
     },
     {
       "_id": "203",
       "title": "Wodka Pfeffer",
-      "alcoholic": "1",
-      "available": "0",
+      "alcoholic": true,
+      "available": false,
       "color": "#C58B63"
     },
     {
       "_id": "204",
       "title": "Wodka Vanille",
-      "alcoholic": "1",
-      "available": "0",
+      "alcoholic": true,
+      "available": false,
       "color": "#C8E2E6"
     },
     {
       "_id": "205",
       "title": "Wodka Zitrone",
-      "alcoholic": "1",
-      "available": "0",
+      "alcoholic": true,
+      "available": false,
       "color": "#F0DF7A"
     },
     {
       "_id": "206",
       "title": "Zimtsirup",
-      "alcoholic": "0",
-      "available": "0",
+      "alcoholic": false,
+      "available": false,
       "color": "#C58B63"
     },
     {
       "_id": "207",
       "title": "Zitrone(n)",
-      "alcoholic": "0",
-      "available": "0",
+      "alcoholic": false,
+      "available": false,
       "color": "#F0DF7A"
     },
     {
       "_id": "208",
       "title": "Zitronenlimonade",
-      "alcoholic": "0",
-      "available": "0",
+      "alcoholic": false,
+      "available": false,
       "color": "#F0DF7A"
     },
     {
       "_id": "209",
       "title": "Zitronensaft",
-      "alcoholic": "0",
-      "available": "0",
+      "alcoholic": false,
+      "available": false,
       "color": "#F0DF7A"
     },
     {
       "_id": "210",
       "title": "Zitronensirup",
-      "alcoholic": "0",
-      "available": "0",
+      "alcoholic": false,
+      "available": false,
       "color": "#F0DF7A"
     },
     {
       "_id": "211",
       "title": "Zucker (weiß)",
-      "alcoholic": "0",
-      "available": "0",
+      "alcoholic": false,
+      "available": false,
       "color": "#FFFFFF"
     },
     {
       "_id": "212",
       "title": "Zuckersirup",
-      "alcoholic": "0",
-      "available": "0",
+      "alcoholic": false,
+      "available": false,
       "color": "#E3BC71"
     },
     {
       "_id": "213",
       "title": "Creme de Menthe (weiß)",
-      "alcoholic": "1",
-      "available": "0",
+      "alcoholic": true,
+      "available": false,
       "color": "#E3FFFC"
     },
     {
       "_id": "3000",
       "title": "Peychaud's Bitter",
-      "alcoholic": "1",
-      "available": "0",
+      "alcoholic": true,
+      "available": false,
       "color": "#F08070"
     },
     {
       "_id": "3001",
       "title": "Jägermeister",
-      "alcoholic": "1",
-      "available": "0",
+      "alcoholic": true,
+      "available": false,
       "color": "#A87300"
     },
     {
       "_id": "3002",
       "title": "Sekt (Rosé)",
-      "alcoholic": "1",
-      "available": "0",
+      "alcoholic": true,
+      "available": false,
       "color": "#FFD6D6"
     },
     {
       "_id": "4000",
       "title": "Mangalore",
-      "alcoholic": "1",
-      "available": "0",
+      "alcoholic": true,
+      "available": false,
       "color": "#E3FFFC"
     },
     {
       "_id": "4001",
       "title": "Johannisbeersaft (rot)",
-      "alcoholic": "0",
-      "available": "0",
+      "alcoholic": false,
+      "available": false,
       "color": "#9E0000"
     },
     {
       "_id": "4004",
       "title": "Tomatensaft",
-      "alcoholic": "0",
-      "available": "0",
+      "alcoholic": false,
+      "available": false,
       "color": "#FF0000"
     },
     {
       "_id": "5001",
       "title": "Honigmelone(n)",
-      "alcoholic": "0",
-      "available": "0",
+      "alcoholic": false,
+      "available": false,
       "color": "#E7F868"
     },
     {
       "_id": "5002",
       "title": "Ananas",
-      "alcoholic": "0",
-      "available": "0",
+      "alcoholic": false,
+      "available": false,
       "color": "#FBFF00"
     },
     {
       "_id": "5003",
       "title": "Orange(n)",
-      "alcoholic": "0",
-      "available": "0",
+      "alcoholic": false,
+      "available": false,
       "color": "#F5AE69"
     },
     {
       "_id": "5004",
       "title": "Zimt Stange(n)",
-      "alcoholic": "0",
-      "available": "0",
+      "alcoholic": false,
+      "available": false,
       "color": "#C58B63"
     },
     {
       "_id": "5005",
       "title": "Rotwein (trocken)",
-      "alcoholic": "1",
-      "available": "0",
+      "alcoholic": true,
+      "available": false,
       "color": "#8F0015"
     },
     {
       "_id": "5006",
       "title": "Obstler",
-      "alcoholic": "1",
-      "available": "0",
+      "alcoholic": true,
+      "available": false,
       "color": "#C99566"
     },
     {
       "_id": "5007",
       "title": "Tee (schwarz)",
-      "alcoholic": "0",
-      "available": "0",
+      "alcoholic": false,
+      "available": false,
       "color": "#E3FFFC"
     },
     {
       "_id": "5008",
       "title": "Gewürznelke(n)",
-      "alcoholic": "0",
-      "available": "0",
+      "alcoholic": false,
+      "available": false,
       "color": "#C58B63"
     },
     {
       "_id": "5009",
       "title": "Butter",
-      "alcoholic": "0",
-      "available": "0",
+      "alcoholic": false,
+      "available": false,
       "color": "#F1E8D5"
     },
     {
       "_id": "5010",
       "title": "Vanillezucker",
-      "alcoholic": "0",
-      "available": "0",
+      "alcoholic": false,
+      "available": false,
       "color": "#E3BC71"
     },
     {
       "_id": "5011",
       "title": "Zuckerhut",
-      "alcoholic": "0",
-      "available": "0",
+      "alcoholic": false,
+      "available": false,
       "color": "#FFF4E0"
     },
     {
       "_id": "5012",
       "title": "Vanilleeis",
-      "alcoholic": "0",
-      "available": "0",
+      "alcoholic": false,
+      "available": false,
       "color": "#F1E8D5"
     },
     {
       "_id": "5013",
       "title": "Kirschen (entsteint)",
-      "alcoholic": "0",
-      "available": "0",
+      "alcoholic": false,
+      "available": false,
       "color": "#FF2E3F"
     },
     {
       "_id": "6000",
       "title": "Kaffee",
-      "alcoholic": "0",
-      "available": "0",
+      "alcoholic": false,
+      "available": false,
       "color": "#000000"
     },
     {
       "_id": "6002",
       "title": "Zucker (braun)",
-      "alcoholic": "0",
-      "available": "0",
+      "alcoholic": false,
+      "available": false,
       "color": "#9E6700"
     },
     {
       "_id": "6003",
       "title": "Melonenlikör (grün)",
-      "alcoholic": "1",
-      "available": "0",
+      "alcoholic": true,
+      "available": false,
       "color": "#B9D88A"
     },
     {
       "_id": "6004",
       "title": "Bier (Guinness)",
-      "alcoholic": "1",
-      "available": "0",
+      "alcoholic": true,
+      "available": false,
       "color": "#D7B66D"
     },
     {
       "_id": "6005",
       "title": "Cider",
-      "alcoholic": "1",
-      "available": "0",
+      "alcoholic": true,
+      "available": false,
       "color": "#B6D28A"
     },
     {
       "_id": "6006",
       "title": "Agavendicksaft",
-      "alcoholic": "0",
-      "available": "0",
+      "alcoholic": false,
+      "available": false,
       "color": "#F2CF8C"
     },
     {
       "_id": "6007",
       "title": "Energy Drink (Red Bull)",
-      "alcoholic": "0",
-      "available": "0",
+      "alcoholic": false,
+      "available": false,
       "color": "#73FF00"
     },
     {
       "_id": "6010",
       "title": "Gurkenscheiben",
-      "alcoholic": "0",
-      "available": "0",
+      "alcoholic": false,
+      "available": false,
       "color": "#80B78A"
     },
     {
       "_id": "6011",
       "title": "Bier (Mexikanisch)",
-      "alcoholic": "1",
-      "available": "0",
+      "alcoholic": true,
+      "available": false,
       "color": "#D7B66D"
     },
     {
       "_id": "6012",
       "title": "Bier",
-      "alcoholic": "1",
-      "available": "0",
+      "alcoholic": true,
+      "available": false,
       "color": "#D7B66D"
     },
     {
       "_id": "6013",
       "title": "Waldmeistersirup",
-      "alcoholic": "0",
-      "available": "0",
+      "alcoholic": false,
+      "available": false,
       "color": "#00ff04"
     },
     {
       "_id": "6014",
       "title": "Salz",
-      "alcoholic": "0",
-      "available": "0",
+      "alcoholic": false,
+      "available": false,
       "color": "#e3fffc"
     }
   ],
@@ -7499,17 +7499,6 @@
       "basic_taste": "2",
       "alcohol_strength": "2",
       "consistency": "2"
-    },
-    {
-      "_id": "6077",
-      "title": "Wodka Bull",
-      "description": "Wodka über Eiswürfel ins Glas geben, mit Energy Drink auffüllen und mit einer Orangenzeste garnieren.",
-      "category": "6",
-      "glass": "1",
-      "rating": 0,
-      "basic_taste": "1",
-      "alcohol_strength": "2",
-      "consistency": "1"
     }
   ],
   "recipesToIngredients": [
@@ -25186,20 +25175,6 @@
       "id_recipe": "253",
       "id_ingredient": "98",
       "amount": 3,
-      "unit": "1"
-    },
-    {
-      "_id": "10830",
-      "id_recipe": "6077",
-      "id_ingredient": "197",
-      "amount": 4,
-      "unit": "1"
-    },
-    {
-      "_id": "10831",
-      "id_recipe": "6077",
-      "id_ingredient": "6007",
-      "amount": 10,
       "unit": "1"
     }
   ]
