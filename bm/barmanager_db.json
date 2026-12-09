@@ -179,7 +179,7 @@
       "_id": "2",
       "title": "Absinth",
       "alcoholic": "1",
-      "available": "1",
+      "available": "0",
       "color": "#8FCE86"
     },
     {
@@ -207,7 +207,7 @@
       "_id": "6",
       "title": "Amaretto",
       "alcoholic": "1",
-      "available": "1",
+      "available": "0",
       "color": "#D4A0B8"
     },
     {
@@ -221,7 +221,7 @@
       "_id": "8",
       "title": "Ananassaft",
       "alcoholic": "0",
-      "available": "1",
+      "available": "0",
       "color": "#FBFF00"
     },
     {
@@ -298,7 +298,7 @@
       "_id": "19",
       "title": "Banane(n)",
       "alcoholic": "0",
-      "available": "1",
+      "available": "0",
       "color": "#F2DC79"
     },
     {
@@ -354,7 +354,7 @@
       "_id": "27",
       "title": "Blue Curacao",
       "alcoholic": "1",
-      "available": "1",
+      "available": "0",
       "color": "#069FFE"
     },
     {
@@ -473,7 +473,7 @@
       "_id": "46",
       "title": "Cola",
       "alcoholic": "0",
-      "available": "1",
+      "available": "0",
       "color": "#0D0D0D"
     },
     {
@@ -627,7 +627,7 @@
       "_id": "69",
       "title": "Gin",
       "alcoholic": "1",
-      "available": "1",
+      "available": "0",
       "color": "#B5D7C0"
     },
     {
@@ -669,7 +669,7 @@
       "_id": "76",
       "title": "Grenadinesirup",
       "alcoholic": "0",
-      "available": "1",
+      "available": "0",
       "color": "#F08070"
     },
     {
@@ -683,7 +683,7 @@
       "_id": "78",
       "title": "Haselnusslikör (Frangelico)",
       "alcoholic": "1",
-      "available": "1",
+      "available": "0",
       "color": "#AD3D00"
     },
     {
@@ -725,14 +725,14 @@
       "_id": "84",
       "title": "Honig",
       "alcoholic": "0",
-      "available": "1",
+      "available": "0",
       "color": "#FFC252"
     },
     {
       "_id": "85",
       "title": "Irish Cream (Bailey's)",
       "alcoholic": "1",
-      "available": "1",
+      "available": "0",
       "color": "#F1E8D5"
     },
     {
@@ -781,7 +781,7 @@
       "_id": "94",
       "title": "Kirschsaft",
       "alcoholic": "0",
-      "available": "1",
+      "available": "0",
       "color": "#FE394A"
     },
     {
@@ -809,7 +809,7 @@
       "_id": "98",
       "title": "Kokoslikör (Batida de Coco)",
       "alcoholic": "1",
-      "available": "1",
+      "available": "0",
       "color": "#FFFFFF"
     },
     {
@@ -893,7 +893,7 @@
       "_id": "111",
       "title": "Limettensaft",
       "alcoholic": "0",
-      "available": "1",
+      "available": "0",
       "color": "#C4DE83"
     },
     {
@@ -970,7 +970,7 @@
       "_id": "123",
       "title": "Maracujasaft",
       "alcoholic": "0",
-      "available": "1",
+      "available": "0",
       "color": "#F4C36A"
     },
     {
@@ -1054,7 +1054,7 @@
       "_id": "136",
       "title": "Orangensaft",
       "alcoholic": "0",
-      "available": "1",
+      "available": "0",
       "color": "#F5AE69"
     },
     {
@@ -1138,7 +1138,7 @@
       "_id": "149",
       "title": "Pfeffer",
       "alcoholic": "0",
-      "available": "1",
+      "available": "0",
       "color": "#534E4B"
     },
     {
@@ -1173,7 +1173,7 @@
       "_id": "155",
       "title": "Rum (braun)",
       "alcoholic": "1",
-      "available": "1",
+      "available": "0",
       "color": "#C99566"
     },
     {
@@ -1187,7 +1187,7 @@
       "_id": "165",
       "title": "Rum (weiß)",
       "alcoholic": "1",
-      "available": "1",
+      "available": "0",
       "color": "#FFECDB"
     },
     {
@@ -1215,7 +1215,7 @@
       "_id": "172",
       "title": "Sekt",
       "alcoholic": "1",
-      "available": "1",
+      "available": "0",
       "color": "#F1E3A3"
     },
     {
@@ -1264,7 +1264,7 @@
       "_id": "179",
       "title": "Tabasco (rot)",
       "alcoholic": "0",
-      "available": "1",
+      "available": "0",
       "color": "#E04242"
     },
     {
@@ -1278,14 +1278,14 @@
       "_id": "181",
       "title": "Tequila (weiß)",
       "alcoholic": "1",
-      "available": "1",
+      "available": "0",
       "color": "#C8E2E6"
     },
     {
       "_id": "182",
       "title": "Tonic Water",
       "alcoholic": "0",
-      "available": "1",
+      "available": "0",
       "color": "#A6D5D2"
     },
     {
@@ -1299,7 +1299,7 @@
       "_id": "184",
       "title": "Triple Sec (Cointreau)",
       "alcoholic": "1",
-      "available": "1",
+      "available": "0",
       "color": "#F5AE69"
     },
     {
@@ -1348,7 +1348,7 @@
       "_id": "194",
       "title": "Whisky",
       "alcoholic": "1",
-      "available": "1",
+      "available": "0",
       "color": "#C99566"
     },
     {
@@ -1369,7 +1369,7 @@
       "_id": "197",
       "title": "Wodka",
       "alcoholic": "1",
-      "available": "1",
+      "available": "0",
       "color": "#C8E2E6"
     },
     {
@@ -1453,7 +1453,7 @@
       "_id": "209",
       "title": "Zitronensaft",
       "alcoholic": "0",
-      "available": "1",
+      "available": "0",
       "color": "#F0DF7A"
     },
     {
@@ -1467,7 +1467,7 @@
       "_id": "211",
       "title": "Zucker (weiß)",
       "alcoholic": "0",
-      "available": "1",
+      "available": "0",
       "color": "#FFFFFF"
     },
     {
@@ -1558,7 +1558,7 @@
       "_id": "5005",
       "title": "Rotwein (trocken)",
       "alcoholic": "1",
-      "available": "1",
+      "available": "0",
       "color": "#8F0015"
     },
     {
@@ -1621,7 +1621,7 @@
       "_id": "6000",
       "title": "Kaffee",
       "alcoholic": "0",
-      "available": "1",
+      "available": "0",
       "color": "#000000"
     },
     {
@@ -1656,14 +1656,14 @@
       "_id": "6006",
       "title": "Agavendicksaft",
       "alcoholic": "0",
-      "available": "1",
+      "available": "0",
       "color": "#F2CF8C"
     },
     {
       "_id": "6007",
-      "title": "Energy Drink",
+      "title": "Energy Drink (Red Bull)",
       "alcoholic": "0",
-      "available": "1",
+      "available": "0",
       "color": "#73FF00"
     },
     {
@@ -1684,7 +1684,7 @@
       "_id": "6012",
       "title": "Bier",
       "alcoholic": "1",
-      "available": "1",
+      "available": "0",
       "color": "#D7B66D"
     },
     {
@@ -1698,7 +1698,7 @@
       "_id": "6014",
       "title": "Salz",
       "alcoholic": "0",
-      "available": "1",
+      "available": "0",
       "color": "#e3fffc"
     }
   ],
@@ -7501,14 +7501,14 @@
       "consistency": "2"
     },
     {
-      "_id": "6076",
-      "title": "_A_Test",
-      "description": "asdfasf",
-      "category": "1",
-      "glass": "5",
-      "rating": 3,
+      "_id": "6077",
+      "title": "Wodka Bull",
+      "description": "Wodka über Eiswürfel ins Glas geben, mit Energy Drink auffüllen und mit einer Orangenzeste garnieren.",
+      "category": "6",
+      "glass": "1",
+      "rating": 0,
       "basic_taste": "1",
-      "alcohol_strength": "1",
+      "alcohol_strength": "2",
       "consistency": "1"
     }
   ],
@@ -24790,34 +24790,6 @@
       "unit": "5"
     },
     {
-      "_id": "10769",
-      "id_recipe": "6076",
-      "id_ingredient": "19",
-      "amount": 1,
-      "unit": "7"
-    },
-    {
-      "_id": "10770",
-      "id_recipe": "6076",
-      "id_ingredient": "8",
-      "amount": 2,
-      "unit": "1"
-    },
-    {
-      "_id": "10771",
-      "id_recipe": "6076",
-      "id_ingredient": "6006",
-      "amount": 3,
-      "unit": "1"
-    },
-    {
-      "_id": "10772",
-      "id_recipe": "6076",
-      "id_ingredient": "6",
-      "amount": 1,
-      "unit": "1"
-    },
-    {
       "_id": "10773",
       "id_recipe": "409",
       "id_ingredient": "199",
@@ -25214,6 +25186,20 @@
       "id_recipe": "253",
       "id_ingredient": "98",
       "amount": 3,
+      "unit": "1"
+    },
+    {
+      "_id": "10830",
+      "id_recipe": "6077",
+      "id_ingredient": "197",
+      "amount": 4,
+      "unit": "1"
+    },
+    {
+      "_id": "10831",
+      "id_recipe": "6077",
+      "id_ingredient": "6007",
+      "amount": 10,
       "unit": "1"
     }
   ]
