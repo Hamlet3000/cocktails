@@ -210,7 +210,11 @@
   function renderIngredients() {
     if (!db) return;
     const query = $('#ingredientSearch').value.trim().toLocaleLowerCase('de');
-    const list = activeIngredients().filter(item => item.title.toLocaleLowerCase('de').includes(query)).sort((a, b) => a.title.localeCompare(b.title, 'de'));
+    const availableOnly = $('#ingredientViewFilter')?.value === 'available';
+    const list = activeIngredients()
+      .filter(item => item.title.toLocaleLowerCase('de').includes(query))
+      .filter(item => !availableOnly || owned(item._id))
+      .sort((a, b) => a.title.localeCompare(b.title, 'de'));
     $('#ownedCount').textContent = `${activeIngredients().filter(item => owned(item._id)).length} / ${activeIngredients().length}`;
     $('#ingredientList').innerHTML = list.length ? list.map(item => {
       const alcoholic = isFlagSet(item.alcoholic);
@@ -599,6 +603,7 @@
   });
 
   $('#ingredientSearch').addEventListener('input', renderIngredients);
+  $('#ingredientViewFilter').addEventListener('change', renderIngredients);
   $('#recipeSearch').addEventListener('input', renderRecipes);
   const filterIds = ['availabilityFilter', 'ratingFilter', 'categoryFilter', 'tasteFilter', 'alcoholFilter', 'consistencyFilter'];
   for (const id of filterIds) $(`#${id}`).addEventListener('change', renderRecipes);
@@ -681,7 +686,7 @@
   $('#recipeGrid').addEventListener('keydown', event => {
     if ((event.key !== 'Enter' && event.key !== ' ') || event.target.closest('button')) return;
     const card = event.target.closest('[data-open-detail]');
-    if (card) { event.preventDefault(); openDetail(card.dataset.open-detail); }
+    if (card) { event.preventDefault(); openDetail(card.dataset.openDetail); }
   });
   $('#closeDetail').addEventListener('click', closeDetail);
   $('#detailCloseBtn').addEventListener('click', closeDetail);
